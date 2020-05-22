@@ -2,7 +2,7 @@
 
 ## Features
 
-* **Tournament creation** (custom sizes, team sizes, custom game, etc.)
+* **Tournament creation** - custom sizes, team sizes, custom game, etc.
 * **Tournament sign up** - teams can register for tournaments by providing their information.
 * **Tournament management** - the tournament host can start the tournament and resolve issues that occur.
 * **Bracket** - a fully features bracket that visualises the matches of a tournament in an unrealistically impressive manner.
