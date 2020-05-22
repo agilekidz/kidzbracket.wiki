@@ -1,30 +1,11 @@
 # Overview
 
 ## Server - client architecture
-We're using Apollo Server in our backend and Apollo Client in our frontend for 
-### Apollo Client - library to make working with GraphQL API’s easy
-Apollo Client is a library that manages requests to a GraphQL endpoint. It also manages state and cache for the user, so that data that's already been fetched doesn't need to be fetched from the endpoint again in order to view the data.
+We're using Apollo Server in our backend and Apollo Client in our frontend.
 
-#### Documentation
-The documentation for Apollo Client can be found [here](https://www.apollographql.com/docs/react/).
-
-### Apollo Server - GraphQL server
-A production ready GraphQL server implementation in JavaScript.
-
-#### Documentation
-The documentation for Apollo Server can be found [here](https://www.apollographql.com/docs/apollo-server/).
 
 ## GraphQL for communication protocol
-GraphQL is a data query and manipulation specification developed by Facebook. Makes it easy to query for the specific data that is wanted, compared to a traditional REST api.
-
-#### Documentation
-The documentation for the GraphQL specification can be found [here](https://graphql.org/).
-
-### TypeGraphQL - easily build GraphQL API’s using TypeScript
-A tool for building GraphQL API's in TypeScript.
-
-#### Documentation
-The documentation for TypeGraphQL can be found [here](https://typegraphql.com/).
+We use GraphQL for data query and manipulation and we use TypeGraphQL for building GraphQL API's in TypeScript. 
 
 -------------------- devops
 ## TypeScript - less painful JavaScript
