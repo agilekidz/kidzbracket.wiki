@@ -1,9 +1,11 @@
 # Style guide
 
 ## How we write code
-Generally we avoid abbreviations.
+We focus on readability and self documenting code.
+We use clear and descriptive names and good structure in the code to achieve this.
 
 ### Naming 
+Generally we avoid abbreviations.
 #### Files 
 Filenames are written in kebab-case.
 
