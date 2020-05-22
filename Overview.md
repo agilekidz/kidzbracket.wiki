@@ -23,6 +23,9 @@ The documentation for Yarn can found [here](https://classic.yarnpkg.com/en/docs/
 ### Docker - consistent environment
 Docker is a tool to easily run applications, using containers.
 
+#### Documentation
+The documentation for Docker can be found [here](https://www.docker.com/get-started).
+
 ### ESLint - JavaScript linting
 ESLint is a very configurable linting tool for JavaScript. Helps maintain high code quality in an easy way.
 
@@ -34,7 +37,8 @@ The documentation for ESLint can be found [here](https://eslint.org/docs/user-gu
 ### Prettier - Formatting code (JavaScript etc.)
 Prettier is an opinionated code formatter that integrates well with ESLint.
 
-#### The documentation for Prettier can be found [here](https://prettier.io/docs/en/install.html).
+#### Documentation
+The documentation for Prettier can be found [here](https://prettier.io/docs/en/install.html).
 
 ### Rules
 
