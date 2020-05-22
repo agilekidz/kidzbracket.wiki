@@ -6,4 +6,15 @@ The folder structure used in this project is heavily inspired by [this Gist](htt
 
 ## Component structure
 
-Components are separated into multiple files
+Components are separated into multiple files as follows
+
+```
+component
+├── component-data.tsx (optional)
+├── component-logic.tsx (optional)
+├── component-styles.ts (optional)
+├── component-view.tsx
+└── index.ts
+```
+
+in order to separate the view and the logic. The `component-data.tsx` fetches data, the `component-logic.tsx` contains logic, such as state, the `component-styles.ts` contains css styling for the view, and the `component-view.tsx` only contains markup, no logic. All properties that the view needs are passed down from the logic or data. The `index.ts` only imports from the component file furthest up in the hierarchy (data > logic > view) and re-exports it.
