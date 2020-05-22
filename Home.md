@@ -15,4 +15,7 @@
 
 ## Technical documentation
 
-* [Overview](/overview)
+* [Overview](https://github.com/agilekidz/kidzbracket/wiki/Overview)
+* [Frontend](https://github.com/agilekidz/kidzbracket/wiki/Frontend)
+* [Backend](https://github.com/agilekidz/kidzbracket/wiki/Backend)
+* [Style guide](https://github.com/agilekidz/kidzbracket/wiki/Style-guide)
