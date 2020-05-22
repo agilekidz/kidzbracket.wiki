@@ -1,5 +1,19 @@
 ## Libraries
 
+The frontend is built with React, but some additional libraries have been used.
+
+### Apollo client
+
+Apollo client is a utility for making requests to GraphQL endpoints with good integration with React. It also has a built-in cache solution.
+
+### React router
+
+React router is a routing solution for React.
+
+### Ant design
+
+Ant design is a UI design library for React, featuring a lot of well-maintained components and great design and accessibility.
+
 ## Folder structure
 
 The folder structure used in this project is heavily inspired by [this Gist](https://gist.github.com/ryanflorence/daafb1e3cb8ad740b346) by Ryan Florence.
