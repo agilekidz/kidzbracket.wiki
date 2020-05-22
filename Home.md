@@ -12,3 +12,7 @@
 * **Listing of tournaments** - on the homepage you can see a list of ongoing and archived tournaments, altough there is no distinction between them as of now. Also, there is no archive function.
 * **List of users** - the users of the site are public information (GDPR monkaS)
 * **Excellent support** - by yours truly, Dinosaur Pascalic
+
+## Technical documentation
+
+* [Overview](/overview)
