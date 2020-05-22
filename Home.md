@@ -9,7 +9,7 @@
 * **Report score** - teams can report that they won a match!
 * **Score contestation** - did the other team wrong you? Now you can contest and shame the their untrue victory in public. Must include admin!
 * **Tournament reloaded** - the web application can be reloaded to view the latest data, since it's not updated when actions are performed.
-* **Listing of tournaments** - on the homepage you can see a list of ongoing and archived tournaments, altough there is no distinction between them as of now. Also, there is no archive function.
+* **Listing of tournaments** - on the homepage you can see a list of ongoing and archived tournaments, although there is no distinction between them as of now. Also, there is no archive function.
 * **List of users** - the users of the site are public information (GDPR monkaS)
 * **Excellent support** - by yours truly, Dinosaur Pascalic
 
