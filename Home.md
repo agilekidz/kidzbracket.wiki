@@ -1,3 +1,1 @@
-# Kidzbracket
-
-Kidzbracket is a website that helps tournament hosts host tournaments. 
+**Kidzbracket** is a web application that makes it easy to host tournaments.
