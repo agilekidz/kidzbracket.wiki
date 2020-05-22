@@ -17,4 +17,4 @@ component
 └── index.ts
 ```
 
-in order to separate the view and the logic. The `component-data.tsx` fetches data, the `component-logic.tsx` contains logic, such as state, the `component-styles.ts` contains css styling for the view, and the `component-view.tsx` only contains markup, no logic. All properties that the view needs are passed down from the logic or data. The `index.ts` only imports from the component file furthest up in the hierarchy (data > logic > view) and re-exports it.
+in order to separate the view and the logic. The `component-data.tsx` fetches data, the `component-logic.tsx` contains logic, such as state, the `component-styles.ts` contains css styling for the view, and the `component-view.tsx` only contains HTML markup and/or other components, no logic. All properties that the view needs are passed down from the logic or data. The `index.ts` only imports from the component file furthest up in the hierarchy (data > logic > view) and re-exports it.
